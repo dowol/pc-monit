@@ -1,0 +1,17 @@
+{
+  "name": "pc-monit",
+  "version": "1.0.0",
+  "workspaces": [
+    "server",
+    "client",
+    "shared"
+  ],
+  "private": true,
+  "scripts": {
+    "dev": "start \"\" yarn run serve && yarn workspace client run dev",
+    "serve": "node dist/server/index"
+  },
+  "dependencies": {
+    "dayjs": "^1.11.19"
+  }
+}

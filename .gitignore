@@ -1,0 +1,10 @@
+dist/
+.idea/
+.vs/
+.vscode/
+.env
+.env.*
+!.env.sample
+*.db
+*.db-*
+node_modules/

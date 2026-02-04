@@ -1,0 +1,7 @@
+{
+  "watch": ["src"],
+  "ext": "js,ts,ejs,scss,css,json",
+
+  "exec": "yarn workspace server run build && node dist/server/index.js",
+  "ignore": ["node_modules"]
+}
